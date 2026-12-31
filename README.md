@@ -1,2 +1,9 @@
-# shotuhenge-global-max-2
-Единый локальный MVP SHOTUHENGE GLOBAL MAX 2.0
+# SHOTUHENGE GLOBAL MAX 2.0
+
+Единый локальный браузерный MVP бизнес-аналитики и бизнес-выставки.
+
+Сайт доступен через GitHub Pages после включения Pages для ветки `main`, папки `/ (root)`.
+
+## Запуск локально
+
+Откройте `index.html` в браузере Chrome.
